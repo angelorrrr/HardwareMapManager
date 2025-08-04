@@ -1,0 +1,1 @@
+# HardwareMapManager
